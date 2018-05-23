@@ -32,7 +32,7 @@
 
 - **A** Ventas, **C** Lotes: Registrar una venta.
 - **LABC** Clientes.
-- **A** Lotes, **L** Proovedores: Registrar una entrega de medicamentos.
+- **A** Lotes, **L** {Provedores, Catálogo de Medicamentos}: Registrar una entrega de medicamentos.
 
 ***
 
