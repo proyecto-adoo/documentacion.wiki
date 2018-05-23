@@ -1,0 +1,55 @@
+**LABC** Listar/Altas/Bajas/Cambios
+
+## Entidades de Información
+
+### Actores
+
+- Empleados
+- Supervisores
+
+### Inventario
+
+- Catálogo de Medicamentos
+- Lotes
+
+### Historial
+
+- Ventas
+
+### Reglas de Operación
+
+- Paquetes de Descuento
+- Estado de Caja
+
+### Adicional
+
+- Sucursales
+
+## Dueño
+
+### Capacidades
+
+- **LABC** Empleados.
+
+- **LABC** Supervisores.
+- **LABC** Medicamentos.
+- **LABC** Paquetes de descuento.
+- **LABC** Sucursales.
+- **L** Ventas.
+
+## Supervisor
+
+### Capacidades
+
+- **C** Estado de Caja : Abrir/Cerrar Turno de caja.
+- **L** Ventas.
+- **C** Lotes: Reducción de existencias por estropeos.
+- **LC** Catálogo de Medicamentos.
+
+## Empleado
+
+### Capacidades
+
+- **A** Ventas, **C** Lotes: Registrar una venta.
+- **LABC** Clientes.
+- **A** Lotes: Registrar una entrega de medicamentos.
