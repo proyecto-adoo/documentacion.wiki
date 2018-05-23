@@ -32,13 +32,13 @@
 
 - **A** Ventas, **C** Lotes: Registrar una venta.
 - **LABC** Clientes.
-- **A** Lotes: Registrar una entrega de medicamentos.
+- **A** Lotes, **L** Proovedores: Registrar una entrega de medicamentos.
 
 ***
 
-## Entidades de Información
+## Información del Sistema
 
-### Actores
+### Relacionada a Actores
 
 - Empleados
 - Supervisores
@@ -60,5 +60,6 @@
 ### Adicional
 
 - Sucursales
+- Proveedores
 
 ***
