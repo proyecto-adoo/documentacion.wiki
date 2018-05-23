@@ -1,17 +1,18 @@
 
 
 **LABC** Listar/Altas/Bajas/Cambios
-
+# Actores
+- Dueño
+- Empleado
+  - Cajero
+  - Supervisor
 
 # Capacidades
 
 ## Dueño
 
 ### Capacidades
-
 - **LABC** Empleados.
-
-- **LABC** Supervisores.
 - **LABC** Catálogo de Medicamentos.
 - **LABC** Paquetes de descuento.
 - **LABC** Sucursales.
@@ -26,7 +27,7 @@
 - **C** Lotes: Reducción de existencias por estropeos.
 - **LC** Catálogo de Medicamentos.
 
-## Empleado
+## Cajero
 
 ### Capacidades
 
@@ -40,7 +41,7 @@
 
 ### Relacionada a Actores
 
-- Empleados
+- Cajero
 - Supervisores
 
 ### Inventario
