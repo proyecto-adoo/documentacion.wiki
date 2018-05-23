@@ -12,7 +12,7 @@
 - **LABC** Empleados.
 
 - **LABC** Supervisores.
-- **LABC** Medicamentos.
+- **LABC** Catálogo de Medicamentos.
 - **LABC** Paquetes de descuento.
 - **LABC** Sucursales.
 - **L** Ventas.
