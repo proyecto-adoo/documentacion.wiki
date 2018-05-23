@@ -1,5 +1,8 @@
 **LABC** Listar/Altas/Bajas/Cambios
 
+
+***
+
 ## Entidades de Información
 
 ### Actores
@@ -24,6 +27,10 @@
 ### Adicional
 
 - Sucursales
+
+***
+
+# Capacidades
 
 ## Dueño
 
