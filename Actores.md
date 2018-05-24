@@ -1,4 +1,4 @@
-#Dueño
-#Empleado
-##Cajero
-##Supervisor
+# Dueño
+# Empleado
+## Cajero
+## Supervisor
