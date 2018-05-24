@@ -1,12 +1,11 @@
 
-
-**LABC** Listar/Altas/Bajas/Cambios
 # Actores
 - Dueño
 - Empleado
   - Cajero
   - Supervisor
 
+**LABC** Listar/Altas/Bajas/Cambios
 # Capacidades
 
 ## Dueño
